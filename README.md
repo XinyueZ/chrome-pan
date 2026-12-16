@@ -41,7 +41,7 @@ Right-click anywhere on a page to toggle Pan mode directly from the top-level co
 - **Global State Across All Tabs**: Toggling `Pan` in any tab immediately syncs across all open tabs, frames (`iframe`), and newly opened pages.
 - **Omnidirectional 1:1 Hand Dragging**: Hold the left mouse button to drag vertically and horizontally, including nested scrollable containers (sidebars, modals, code blocks, chat panels) with natural scroll chaining.
 - **PDF-Reader-Style Focus**: While Pan mode is active:
-  - Custom animated SVG hand cursor with playful **grab** (fingers curl + squish + inward pinch ring + subtle drag tilt) and **release** (springy uncurl pop + outward puff ring) animations.
+  - Crisp Retina two-state hardware cursors: **open hand** when idle (release) and **clenched fist** while holding/dragging (grab), with zero lag.
   - Mouse wheel and trackpad scrolling are disabled.
   - Text selection and stray mouse clicks are disabled.
 - **Smart Interactive Exemptions**: Essential controls continue working normally inside Pan mode:
@@ -130,7 +130,7 @@ chrome-pan/
 - **全局同步生效**：在任意标签页切换后，所有已打开标签页、页面内 `iframe` 及新开标签页实时同步开启或关闭。
 - **全方向 1:1 拖动与局部滚动支持**：按住鼠标左键可上下左右全方向拖动页面，支持侧边栏、代码框、弹窗、聊天区等独立滚动容器的平滑滚动与自动滚动链传递。
 - **类 PDF 阅读器沉浸体验**：开启 Pan 模式后：
-  - 内置灵动的自定义矢量手掌光标，带有**「抓」**（五指收拢握拳 + 按压回弹 + 收缩光环 + 拖动微倾）与**「放」**（弹性张开回弹 + 扩散光环）动画。
+  - 高清双态原生硬件光标：松开时显示**张开手掌（放）**，按住拖动时瞬切为**握拳抓取（抓）**，零延迟、原生丝滑。
   - 禁用鼠标滚轮与触控板滚动。
   - 禁用文字划选与非交互区域的点击操作。
 - **保留必要交互元素**：在 Pan 模式下，以下交互依然正常可用：
