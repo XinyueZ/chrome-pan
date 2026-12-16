@@ -1,0 +1,125 @@
+html[data-pan-active="true"],
+html[data-pan-active="true"] body {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+html[data-pan-active="true"] * {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -webkit-user-drag: none !important;
+}
+
+/* Open hand cursor across non-exempt page regions */
+html[data-pan-active="true"][data-pan-cursor="true"],
+html[data-pan-active="true"][data-pan-cursor="true"] body,
+html[data-pan-active="true"][data-pan-cursor="true"] *:not(
+  input,
+  textarea,
+  select,
+  option,
+  button,
+  button *,
+  summary,
+  summary *,
+  a[href],
+  a[href] *,
+  area[href],
+  [role="button"],
+  [role="button"] *,
+  [role="link"],
+  [role="link"] *,
+  [role="tab"],
+  [role="tab"] *,
+  [role="menuitem"],
+  [role="menuitem"] *,
+  [role="switch"],
+  [role="switch"] *,
+  [role="checkbox"],
+  [role="checkbox"] *,
+  [role="radio"],
+  [role="radio"] *,
+  [role="textbox"],
+  [role="textbox"] *,
+  [role="searchbox"],
+  [role="searchbox"] *,
+  [role="combobox"],
+  [role="combobox"] *,
+  [role="spinbutton"],
+  [role="spinbutton"] *,
+  [role="slider"],
+  [role="slider"] *,
+  [contenteditable="true"],
+  [contenteditable="true"] *,
+  [contenteditable=""],
+  [contenteditable=""] *,
+  [draggable="true"]:not(img):not(a),
+  [data-drag-handle],
+  [data-drag-handle] *,
+  [data-draggable],
+  [data-window-header],
+  [data-window-header] *,
+  .drag-handle,
+  .drag-handle *,
+  .titlebar,
+  .titlebar *,
+  .title-bar,
+  .title-bar *,
+  .window-header,
+  .window-header *,
+  .modal-header,
+  .modal-header *,
+  .dialog-header,
+  .dialog-header *,
+  .ui-draggable-handle,
+  .ui-draggable-handle *,
+  [style*="cursor: move"],
+  [style*="cursor:move"]
+) {
+  cursor: grab !important;
+}
+
+/* Restore text selection and text cursor inside editable inputs */
+html[data-pan-active="true"] input:not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+html[data-pan-active="true"] textarea,
+html[data-pan-active="true"] [contenteditable="true"],
+html[data-pan-active="true"] [contenteditable="true"] *,
+html[data-pan-active="true"] [contenteditable=""],
+html[data-pan-active="true"] [contenteditable=""] *,
+html[data-pan-active="true"] [role="textbox"],
+html[data-pan-active="true"] [role="textbox"] *,
+html[data-pan-active="true"] [role="searchbox"],
+html[data-pan-active="true"] [role="searchbox"] * {
+  cursor: text !important;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+}
+
+/* Restore pointer cursor on buttons and hyperlinks */
+html[data-pan-active="true"] button,
+html[data-pan-active="true"] button *,
+html[data-pan-active="true"] summary,
+html[data-pan-active="true"] summary *,
+html[data-pan-active="true"] select,
+html[data-pan-active="true"] a[href],
+html[data-pan-active="true"] a[href] *,
+html[data-pan-active="true"] [role="button"],
+html[data-pan-active="true"] [role="button"] *,
+html[data-pan-active="true"] [role="link"],
+html[data-pan-active="true"] [role="link"] *,
+html[data-pan-active="true"] [role="tab"],
+html[data-pan-active="true"] [role="tab"] *,
+html[data-pan-active="true"] input[type="button"],
+html[data-pan-active="true"] input[type="submit"],
+html[data-pan-active="true"] input[type="reset"],
+html[data-pan-active="true"] input[type="checkbox"],
+html[data-pan-active="true"] input[type="radio"] {
+  cursor: pointer !important;
+}
+
+/* Closed hand while actively dragging; disable smooth scroll lag during drag */
+html[data-pan-active="true"][data-pan-dragging="true"],
+html[data-pan-active="true"][data-pan-dragging="true"] * {
+  cursor: grabbing !important;
+  scroll-behavior: auto !important;
+}
