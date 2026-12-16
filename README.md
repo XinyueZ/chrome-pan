@@ -11,6 +11,7 @@ A minimalist Chromium / Dia browser extension that turns any web page into a PDF
 | [Overview](#overview) | [简介](#简介) |
 | [Context Menu](#context-menu) | [右键菜单](#右键菜单) |
 | [Features](#features) | [功能特性](#功能特性) |
+| [Restrictions in Pan Mode](#restrictions-in-pan-mode) | [Pan 模式下的功能限制](#pan-模式下的功能限制) |
 | [Installation (Side-Load)](#installation) | [安装方法（Side-Load 本地加载）](#安装方法) |
 | [Usage](#usage) | [使用方式](#使用方式) |
 | [Project Structure](#project-structure) | [项目结构](#项目结构) |
@@ -49,6 +50,18 @@ Right-click anywhere on a page to toggle Pan mode directly from the top-level co
   - Hyperlinks (`a[href]`, `[role="link"]`)
   - Floating sub-window titlebars ("window within a window" — grab the top bar of a draggable modal/dialog to move it as usual)
   - Native right-click context menu (always accessible to toggle Pan off)
+
+### Restrictions in Pan Mode
+
+> [!WARNING]
+> **IMPORTANT — The following browser & page interactions are INTENTIONALLY DISABLED while Pan mode is active across all tabs:**
+>
+> - ⛔ **Mouse wheel & trackpad scrolling** — completely locked; scrolling is only possible by left-click dragging.
+> - ⛔ **Text selection & drag-to-copy** — selecting page text with the mouse is disabled (except inside editable inputs).
+> - ⛔ **General mouse clicks / double-clicks / middle-clicks** — clicking on non-interactive page areas (plain text, cards, divs, images, canvases) is blocked.
+> - ⛔ **Native image & element dragging** — dragging images or generic page elements is disabled.
+>
+> **✅ Still available in Pan mode:** `input` / `textarea` / `select` / `contenteditable` fields, **buttons**, **hyperlinks** (`a[href]`), **floating sub-window titlebar dragging**, and the **right-click context menu** (to uncheck `Pan ✓` at any time).
 
 ### Installation
 
@@ -126,6 +139,18 @@ chrome-pan/
   - 超链接（`a[href]`、`[role="link"]`）
   - 「窗口中套窗口」的浮窗/弹窗顶部标题栏拖动（可直接抓住子窗口顶部拖动位置）
   - 鼠标右键菜单（始终可用，随时可右键取消 Pan）
+
+### Pan 模式下的功能限制
+
+> [!WARNING]
+> **⚠️ 醒目提示 — 开启 Pan 模式后，全局所有标签页的以下操作将被主动限制 / 禁用：**
+>
+> - ⛔ **鼠标滚轮与触控板滚动**：完全禁用，仅能通过按住鼠标左键拖动页面来滚动。
+> - ⛔ **页面文字划选与拖选复制**：禁止用鼠标选中普通网页文字（输入框内部除外）。
+> - ⛔ **非交互区域的鼠标单击 / 双击 / 中键点击**：普通正文、图片、空白区域、非按钮容器的点击事件均会被拦截屏蔽。
+> - ⛔ **图片与普通元素的原生拖拽**：禁用拖动图片或普通网页元素。
+>
+> **✅ Pan 模式下仍可正常使用：** **输入框**（`input` / `textarea` / `select` / `contenteditable`）、**按钮**（`button`）、**超链接**（`a[href]`）、**浮窗/子窗口顶部标题栏拖动**，以及**鼠标右键菜单**（随时可右键取消 `Pan ✓` 恢复正常模式）。
 
 ### 安装方法
 
